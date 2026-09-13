@@ -1,0 +1,18 @@
+@import "tailwindcss" theme(static);
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Public Sans', sans-serif;
+
+  --color-ionos-50: #E8EEF6;
+  --color-ionos-100: #D1DDF0;
+  --color-ionos-200: #A3BBE1;
+  --color-ionos-300: #7599D2;
+  --color-ionos-400: #4777C3;
+  --color-ionos-500: #003D8F;
+  --color-ionos-600: #003270;
+  --color-ionos-700: #002755;
+  --color-ionos-800: #001F44;
+  --color-ionos-900: #001B41;
+  --color-ionos-950: #000E21;
+}
