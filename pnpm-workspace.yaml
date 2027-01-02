@@ -5,3 +5,13 @@ allowBuilds:
   maplibre-gl: false
   unrs-resolver: false
   vue-demi: false
+
+overrides:
+  # @ionos-cloud/sdk-nodejs-container-registry@1.1.0 pins axios ^0.21.1; fixes for GHSA-jr5f-v2jv-69x6, GHSA-26pv-57r2-4g6r and others need >=0.36.0
+  '@ionos-cloud/sdk-nodejs-container-registry>axios': ^0.36.0
+  # @mapbox/node-pre-gyp@2.0.3 pins tar ^7.4.0; fixes for GHSA-mhqm-9wj8-w7r4, GHSA-q375-c72j-q2hj and others need >=8.2.1
+  '@mapbox/node-pre-gyp>tar': ^8.2.1
+  # @vercel/nft@1.11.23 pins glob ^14.0.7; fixes for GHSA-ph72-6qx5-m2gq and GHSA-w4g8-mp59-hhc3 need >=15.0.14
+  '@vercel/nft>glob': ^15.0.14
+  # readdir-glob@3.0.1 (via archiver@8) pins minimatch ^10.2.2; fixes for GHSA-g3hv-75wg-m249 and GHSA-c859-jr93-m5j4 need >=11.0.8
+  'readdir-glob>minimatch': ^11.0.8
