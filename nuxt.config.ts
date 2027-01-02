@@ -1,3 +1,5 @@
+import type { RuntimeConfig } from 'nuxt/schema'
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   modules: [
@@ -34,7 +36,7 @@ export default defineNuxtConfig({
       cookie: {
         secure: !import.meta.dev
       }
-    }
+    } as RuntimeConfig['session']
   },
 
   routeRules: {
